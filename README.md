@@ -1,0 +1,1 @@
+# Generative_AI_and_the_Artistic_Revolution_From_Collaboration_to_Creation
