@@ -1,0 +1,35 @@
+# Simplified requirements for better compatibility
+# Core ML libraries
+torch==2.2.1+cpu
+torchvision==0.28.2+cpu
+torchaudio==2.2.2+cpu
+--index-url https://download.pytorch.org/whl/cpu
+
+# Fix NumPy compatibility
+numpy==1.24.3
+
+# Web interface
+streamlit==1.28.0
+
+# Text-to-Image
+diffusers==0.21.4
+transformers==4.30.2
+accelerate==0.20.3
+safetensors==0.3.1
+huggingface_hub==0.16.4
+
+# Text generation
+tokenizers==0.13.3
+
+# Music generation (optional)
+# audiocraft==1.0.0
+librosa==0.10.0
+soundfile==0.12.1
+
+# 3D/Visual generation
+plotly==5.15.0
+matplotlib==3.7.1
+pillow==9.5.0
+
+# Additional utilities
+scipy==1.10.1

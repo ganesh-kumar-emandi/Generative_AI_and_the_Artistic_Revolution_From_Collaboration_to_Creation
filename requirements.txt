@@ -1,0 +1,35 @@
+# Core dependencies for optimized CPU performance
+torch==2.2.0+cpu
+torchvision==0.28.0+cpu
+torchaudio==2.2.0+cpu
+--index-url https://download.pytorch.org/whl/cpu
+
+# Fix NumPy compatibility issue
+numpy==1.24.3
+
+# Text-to-Image optimized
+diffusers==0.24.0
+transformers==4.35.0
+accelerate==0.24.0
+safetensors==0.4.0
+huggingface_hub==0.19.0
+
+# Text generation optimized
+tokenizers==0.15.0
+
+# Music generation
+audiocraft==1.0.0
+librosa==0.10.1
+soundfile==0.12.1
+
+# 3D/Visual generation
+plotly==5.17.0
+matplotlib==3.8.0
+pillow==10.0.1
+
+# Web interface
+streamlit==1.28.0
+
+# Additional optimizations
+optimum==1.14.0
+onnxruntime==1.16.0
